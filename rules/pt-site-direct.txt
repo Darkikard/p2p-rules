@@ -1,5 +1,5 @@
 # IYUU PT Site Domains → Direct (from pre-dessert-sites)
-# Generated: 2026-11-01 09:55:20
+# Generated: 2026-12-01 20:11:21
 13city.org
 1ptba.com
 52pt.site
@@ -55,6 +55,7 @@ hdroute.org
 hdsky.me
 hdtime.org
 hdvideo.top
+hdwing.org
 hellenic-hd.cc
 hhanclub.net
 homiehelpdesk.net
@@ -203,6 +204,7 @@ tracker.hdroute.org
 tracker.hdsky.me
 tracker.hdtime.org
 tracker.hdvideo.top
+tracker.hdwing.org
 tracker.hellenic-hd.cc
 tracker.hhanclub.net
 tracker.homiehelpdesk.net

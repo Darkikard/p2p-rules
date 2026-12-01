@@ -1,5 +1,5 @@
 # All IYUU PT/BT/Download Rules → Direct
-# Generated: 2026-11-01 09:55:20
+# Generated: 2026-12-01 20:11:21
 115.com
 115cdn.com
 123pan.com
@@ -103,6 +103,7 @@ hdsky.me
 hdtime.org
 hdvbits.com
 hdvideo.top
+hdwing.org
 hellenic-hd.cc
 hhanclub.net
 homiehelpdesk.net
@@ -300,6 +301,7 @@ tracker.hdroute.org
 tracker.hdsky.me
 tracker.hdtime.org
 tracker.hdvideo.top
+tracker.hdwing.org
 tracker.hdzone.me
 tracker.hellenic-hd.cc
 tracker.hhanclub.net
